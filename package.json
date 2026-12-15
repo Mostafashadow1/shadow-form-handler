@@ -3,7 +3,20 @@
   "version": "2.0.2",
   "main": "dist/shadow-form-handler.js",
   "types": "dist/index.d.ts",
-  "description": "v2.0.1 is a powerful and flexible form-handling and validation library for JavaScript and TypeScript. It simplifies the process of creating and managing complex forms by providing a rich set of features, an intuitive API, and an extensible architecture. Whether you’re building simple forms or complex multi-step workflows, shadow-form-handler v2.0.0 has you covered with robust validation, dynamic field management, and seamless integration capabilities.",
+  "description": "Form handling and validation for JavaScript and TypeScript: built-in and custom rules, async validation, dependent fields, dynamic fields, i18n and hooks. Install from npm or load it with a script tag.",
+  "keywords": [
+    "form",
+    "forms",
+    "form-validation",
+    "validation",
+    "validator",
+    "form-handler",
+    "async-validation",
+    "dynamic-forms",
+    "i18n",
+    "javascript",
+    "typescript"
+  ],
   "homepage": "https://github.com/Mostafashadow1/shadow-form-handler",
   "repository": {
     "type": "git",
